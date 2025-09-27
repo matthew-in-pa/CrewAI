@@ -1,0 +1,8 @@
+ai1/
+AutoGen/
+db/
+stockanalysis/__pycache__
+stockanalysis/db
+stockanalysis/tools/__pycache__
+.env
+
